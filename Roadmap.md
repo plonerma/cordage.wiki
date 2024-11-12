@@ -6,6 +6,11 @@
 - [ ] Allow users to specify which features to use
 - [ ] By default, derive the used feature-set from the functions arguments
 
+### Series Functionality
+- [ ] Find a more clear way of dealing with the series-feature:
+  - [ ] Enabling better integration with job managers such as slurm
+  - [ ] Enable isolation of trials into separate processes
+
 
 ### Documentation
 
@@ -20,4 +25,4 @@
 
 ### To be deprecated
 
-- Nested global config
+- [ ] Nested global config
